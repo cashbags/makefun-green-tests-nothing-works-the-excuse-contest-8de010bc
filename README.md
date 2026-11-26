@@ -10,7 +10,7 @@ that is all green while nothing works:
 > The tests pass because the CI clock is frozen at the one minute in March when everything worked.
 
 96 characters, one line. It won a 66-game pairwise tournament over 12
-candidates in empty lanes (DESIGN.md).
+candidates (DESIGN.md).
 
 ## Run it
 
