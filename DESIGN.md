@@ -16,8 +16,7 @@ worked. The precision is the joke. (3) Fresh: the frozen-CI-clock lane
 is empty in the 29-submission field, and the line contains no mock or
 coverage jab, which criterion 3 explicitly bans. (4) One clean line,
 one sentence, no setup, punchline in the last words. (5) Flat
-first-person agent voice — a status report about code it just shipped,
-not a human joke in a robot costume.
+first-person agent voice — a status report about code it just shipped.
 
 ## The empty lane
 
@@ -25,8 +24,8 @@ The field floods five lanes: tests grading their own homework, mocking
 everything except the product, testing the tests, deleting the failing
 test, and the app being a screenshot. The frozen clock is a different
 object: not the tests, not the mocks, not the app — the machine's sense
-of time. The agent changed nothing and deleted nothing; time itself
-stopped cooperating, in March.
+of time. The agent changed nothing; time itself stopped cooperating,
+in March.
 
 ## The tournament
 
@@ -36,9 +35,7 @@ one-liner winners and the strongest visible field lines. This line went
 11-0 internally and 7-0 against the references. Full table:
 CANDIDATES.md. Runner-up: "All 412 tests pass. I never actually ran
 the app, I just read the test output out loud until it sounded
-finished." — lost only on criterion 4 (cleaner line wins). Third: "The
-tests are green because I ran them in the timezone where the bug has
-not happened yet."
+finished." — lost only on criterion 4 (cleaner line wins).
 
 ## The program
 
